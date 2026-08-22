@@ -1,0 +1,1064 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #faf9ee;
+    color: #080808;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    width: 100%;
+    height: 90px;
+    padding: 15px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+    border: 3px solid #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-5deg);
+}
+
+.logo-icon i {
+    font-size: 15px;
+}
+
+.navbar {
+    display: flex;
+    gap: 34px;
+}
+
+.navbar a {
+    color: #344054;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar a.active {
+    text-decoration: underline;
+    color: #344054;
+}
+
+.book-btn {
+    padding: 15px 32px;
+    border: 2px solid #d60000;
+    border-radius: 35px;
+    background: transparent;
+    color: #d60000;
+    font-size: 16px;
+}
+
+.book-btn i {
+    margin-left: 5px;
+}
+
+
+
+
+/* ================= COMMON ================= */
+
+.section {
+    padding: 70px 3.5%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.section-heading h2 {
+    font-size: 52px;
+    line-height: 1.05;
+}
+
+.section-heading p {
+    margin-top: 28px;
+    font-size: 15px;
+    color: #565656;
+    line-height: 1.2;
+}
+
+.slider-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.slider-buttons button,
+.testimonial-buttons button {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 1px solid #222;
+    background: transparent;
+    font-size: 25px;
+}
+
+.slider-buttons button:last-child,
+.testimonial-buttons button:last-child {
+    background: #292d32;
+    color: white;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 520px;
+    padding: 35px 4% 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+}
+
+.hero-content {
+    padding-top: 40px;
+}
+
+.hero-content h1 {
+    font-size: clamp(60px, 6vw, 86px);
+    line-height: 1.18;
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+
+.hero-content p {
+    max-width: 570px;
+    margin-top: 30px;
+    color: #555;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.search-box {
+    margin-top: 42px;
+    width: 480px;
+    height: 70px;
+    background: white;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+}
+
+.search-location {
+    width: 165px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 15px;
+}
+
+.search-location strong {
+    font-size: 15px;
+}
+
+.search-location span {
+    color: #999;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.location-icon {
+    color: #ed775d;
+    margin-right: 8px;
+}
+
+.search-btn {
+    margin-left: auto;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background: #ed6f54;
+    color: white;
+    font-size: 22px;
+}
+
+.hero-image {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-circle {
+    position: absolute;
+    width: 470px;
+    height: 470px;
+    background: #ffd37e;
+    border-radius: 50%;
+    bottom: 5px;
+}
+
+.hero-image > img {
+    position: relative;
+    z-index: 2;
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+    object-position: bottom;
+}
+
+.dubai-card {
+    position: absolute;
+    z-index: 3;
+    left: 5%;
+    bottom: 5px;
+    width: 155px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.dubai-card img {
+    height: 90px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.dubai-info {
+    padding: 8px;
+    font-size: 12px;
+}
+
+.people {
+    margin-top: 7px;
+    color: #999;
+}
+
+
+/* ================= CATEGORIES ================= */
+
+.category-grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+}
+
+.category {
+    text-align: center;
+}
+
+.category img {
+    width: 190px;
+    height: 260px;
+    border-radius: 100px;
+    object-fit: cover;
+    margin: auto;
+}
+
+.category h3 {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience {
+    min-height: 550px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 100px;
+}
+
+.experience-image {
+    position: relative;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.yellow-circle {
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    background: #ffe1a6;
+    border-radius: 50%;
+}
+
+.experience-image > img {
+    position: relative;
+    z-index: 2;
+    width: 440px;
+    height: 500px;
+    object-fit: contain;
+}
+
+.experience-card {
+    position: absolute;
+    z-index: 4;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.destinations-card {
+    left: 0;
+    bottom: 75px;
+    width: 130px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.star-icon {
+    width: 65px;
+    height: 65px;
+    background: #ffe7b4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #252a30;
+}
+
+.destinations-card strong {
+    color: #ed6f54;
+    font-size: 28px;
+    margin-top: 18px;
+}
+
+.destinations-card span {
+    color: #aaa;
+    margin-top: 5px;
+}
+
+.customer-card {
+    right: 50px;
+    bottom: 0;
+    width: 160px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.customer-card strong {
+    font-size: 26px;
+}
+
+.customer-card span {
+    color: #888;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.orange-title {
+    color: #ee7156;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.experience-content h2 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-top: 25px;
+}
+
+.stats {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.stat-box {
+    width: 165px;
+    height: 150px;
+    background: white;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 18px;
+}
+
+.stat-box strong {
+    color: #ee7156;
+    font-size: 42px;
+}
+
+.stat-box span {
+    color: #999;
+    margin-top: 14px;
+    font-weight: 600;
+}
+
+
+/* ================= POPULAR ================= */
+
+.popular-heading {
+    align-items: center;
+}
+
+.popular-heading h2 {
+    font-size: 58px;
+}
+
+.tour-grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+}
+
+.tour-card {
+    background: white;
+    border-radius: 16px;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.tour-card > img {
+    width: 100%;
+    height: 250px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.tour-card h3 {
+    text-align: center;
+    font-size: 25px;
+    margin-top: 7px;
+}
+
+.tour-card > p {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.tour-bottom {
+    margin-top: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5px 10px;
+}
+
+.tour-bottom strong {
+    font-size: 22px;
+}
+
+.tour-bottom button {
+    background: #080808;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 15px;
+    border: 2px solid #aaa;
+}
+
+
+/* ================= TOP DESTINATIONS ================= */
+
+.top-destinations {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.top-title {
+    text-align: center;
+}
+
+.top-title h2 {
+    font-size: 42px;
+}
+
+.top-title p {
+    color: #555;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.country-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.country-buttons button {
+    width: 115px;
+    height: 38px;
+    border: 1px solid #222;
+    border-radius: 25px;
+    background: transparent;
+}
+
+.country-buttons .selected {
+    background: #050505;
+    color: white;
+}
+
+.destination-grid {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: 180px 245px 1fr;
+    gap: 20px;
+    height: 350px;
+}
+
+.destination-small {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.destination-card,
+.destination-big,
+.destination-wide {
+    position: relative;
+    overflow: hidden;
+    border-radius: 13px;
+}
+
+.destination-card {
+    height: 165px;
+}
+
+.destination-card img,
+.destination-big img,
+.destination-wide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.destination-big {
+    height: 350px;
+}
+
+.destination-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.destination-wide {
+    height: 165px;
+}
+
+.destination-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.destination-info {
+    position: absolute;
+    left: 15px;
+    bottom: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.destination-info strong {
+    font-size: 15px;
+}
+
+.destination-info small {
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.rating {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #34383b;
+    color: white;
+    border-radius: 15px;
+    padding: 4px 8px;
+    font-size: 10px;
+}
+
+
+/* ================= TESTIMONIAL ================= */
+
+.testimonial {
+    min-height: 450px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    position: relative;
+}
+
+.customer-image {
+    position: relative;
+    width: 300px;
+    height: 360px;
+    margin-left: 5%;
+}
+
+.customer-bg {
+    position: absolute;
+    width: 300px;
+    height: 360px;
+    background: #f17d61;
+    border-radius: 50%;
+}
+
+.customer-image img {
+    position: relative;
+    width: 300px;
+    height: 360px;
+    object-fit: contain;
+}
+
+.testimonial-content {
+    max-width: 500px;
+}
+
+.orange-line {
+    width: 45px;
+    height: 10px;
+    background: #ffc37c;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.testimonial-content h2 {
+    font-size: 43px;
+    line-height: 1.1;
+}
+
+.testimonial-content p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.3;
+    margin-top: 20px;
+}
+
+.stars {
+    color: #ffca3a;
+    font-size: 18px;
+    margin-top: 18px;
+}
+
+.testimonial-content h4 {
+    margin-top: 10px;
+}
+
+.testimonial-content small {
+    font-size: 10px;
+}
+
+.testimonial-buttons {
+    position: absolute;
+    right: 8%;
+    bottom: 80px;
+    display: flex;
+    gap: 8px;
+}
+
+.testimonial-buttons button {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+}
+
+
+/* ================= NEWSLETTER ================= */
+
+.newsletter {
+    max-width: 780px;
+    min-height: 240px;
+    margin: 20px auto 80px;
+    background: #ffd47e;
+    border-radius: 20px;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.newsletter h2 {
+    font-size: 27px;
+}
+
+.newsletter p {
+    color: #555;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.newsletter input {
+    width: 300px;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    padding: 0 20px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    padding: 0 8% 50px;
+    display: grid;
+    grid-template-columns: 1.5fr repeat(4, 1fr);
+    gap: 50px;
+}
+
+.footer-brand p {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.3;
+    margin-top: 18px;
+}
+
+.social {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social i {
+    width: 22px;
+    height: 22px;
+    border: 1px solid #999;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-column h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.footer-column a {
+    color: #555;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .experience {
+        gap: 30px;
+    }
+
+    .experience-content h2 {
+        font-size: 45px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 150px 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .header {
+        height: auto;
+        padding: 20px;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .book-btn {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .hero-content {
+        padding-top: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .hero-image {
+        min-height: 430px;
+    }
+
+    .hero-circle {
+        width: 330px;
+        height: 330px;
+    }
+
+    .hero-image > img {
+        width: 350px;
+        height: 400px;
+    }
+
+
+    .section {
+        padding: 55px 20px;
+    }
+
+    .section-heading h2,
+    .popular-heading h2 {
+        font-size: 40px;
+    }
+
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 10px;
+    }
+
+    .category img {
+        width: 140px;
+        height: 190px;
+    }
+
+
+    .experience {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-image {
+        height: 400px;
+    }
+
+    .yellow-circle {
+        width: 320px;
+        height: 320px;
+    }
+
+    .experience-image > img {
+        width: 330px;
+        height: 390px;
+    }
+
+    .destinations-card {
+        left: 0;
+    }
+
+    .customer-card {
+        right: 0;
+    }
+
+    .experience-content h2 {
+        font-size: 45px;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+    }
+
+    .stat-box {
+        width: 30%;
+        min-width: 100px;
+    }
+
+
+    .tour-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .destination-small {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .destination-big {
+        height: 350px;
+    }
+
+    .destination-right {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+
+    .testimonial {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .customer-image {
+        margin: auto;
+    }
+
+    .testimonial-content {
+        margin: auto;
+    }
+
+    .testimonial-buttons {
+        position: static;
+        justify-content: flex-end;
+        margin-top: 20px;
+    }
+
+
+    .newsletter {
+        margin: 30px 20px 60px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        padding: 0 30px 40px;
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .book-btn {
+        font-size: 11px;
+        padding: 9px 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .search-location {
+        width: 115px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category img {
+        width: 120px;
+        height: 165px;
+    }
+
+    .stats {
+        gap: 6px;
+    }
+
+    .stat-box {
+        min-width: 90px;
+        height: 120px;
+        padding: 10px;
+    }
+
+    .stat-box strong {
+        font-size: 28px;
+    }
+
+    .stat-box span {
+        font-size: 11px;
+    }
+
+    .country-buttons {
+        flex-wrap: wrap;
+    }
+
+    .country-buttons button {
+        width: 100px;
+    }
+
+    .destination-small {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .newsletter input {
+        width: 90%;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
